@@ -1,0 +1,20 @@
+# Node
+node_modules/
+
+# Java
+target/
+*.class
+*.jar
+
+# CAP generated
+db/src/gen/
+srv/src/gen/
+
+# MTA
+mta_archives/
+*.mtar
+
+# IDE
+.idea/
+*.iml
+.vscode/
